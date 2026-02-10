@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MagicBox 俄羅斯方塊</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="top">
+        <div class="brand">
+          <div class="brand__title">MagicBox</div>
+          <div class="brand__sub">俄羅斯方塊</div>
+        </div>
+        <div class="top__actions">
+          <button id="btnPause" class="btn btn--ghost" type="button">暫停</button>
+          <button id="btnRestart" class="btn" type="button">重新開始</button>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="stage">
+          <canvas id="game" width="480" height="720"></canvas>
+          <div class="overlay" id="overlay">
+            <div class="card">
+              <div class="card__title" id="overlayTitle">按 Enter 開始</div>
+              <div class="card__desc" id="overlayDesc">
+                方向鍵移動/旋轉，空白鍵瞬降，C 保留，P 暫停。
+              </div>
+              <div class="card__row">
+                <button id="btnStart" class="btn btn--big" type="button">開始</button>
+              </div>
+              <ul class="tips">
+                <li><b>←/→</b> 移動</li>
+                <li><b>↓</b> 軟降（加分）</li>
+                <li><b>↑</b> 旋轉（順時針）</li>
+                <li><b>Z</b> 逆時針旋轉</li>
+                <li><b>Space</b> 瞬降（硬降）</li>
+                <li><b>C</b> Hold（保留）</li>
+                <li><b>P</b> 暫停/繼續</li>
+                <li><b>Enter</b> 開始/繼續</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <aside class="side">
+          <div class="panel">
+            <div class="panel__title">狀態</div>
+            <div class="stats">
+              <div class="stat"><div class="stat__k">分數</div><div class="stat__v" id="uiScore">0</div></div>
+              <div class="stat"><div class="stat__k">等級</div><div class="stat__v" id="uiLevel">1</div></div>
+              <div class="stat"><div class="stat__k">消行</div><div class="stat__v" id="uiLines">0</div></div>
+              <div class="stat"><div class="stat__k">連消</div><div class="stat__v" id="uiCombo">0</div></div>
+            </div>
+          </div>
+
+          <div class="panel grid2">
+            <div class="panel__title">下一顆</div>
+            <canvas id="next" width="160" height="160"></canvas>
+          </div>
+
+          <div class="panel grid2">
+            <div class="panel__title">Hold</div>
+            <canvas id="hold" width="160" height="160"></canvas>
+          </div>
+
+          <div class="panel">
+            <div class="panel__title">小提示</div>
+            <div class="panel__body">
+              這版走「乾淨俐落」：有陰影、霓虹邊、消行閃光與微粒，但不會過度干擾視線。
+            </div>
+          </div>
+        </aside>
+      </main>
+
+      <footer class="foot">
+        <div class="foot__left">Made with Canvas · 離線可玩</div>
+        <div class="foot__right">按 P 暫停｜按 C Hold｜Space 瞬降</div>
+      </footer>
+    </div>
+
+    <script src="./tetris.js"></script>
+  </body>
+</html>
+
+
+

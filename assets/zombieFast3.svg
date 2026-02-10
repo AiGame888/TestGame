@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="zf3skin" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ccffd7"/>
+      <stop offset="1" stop-color="#268a58"/>
+    </linearGradient>
+    <linearGradient id="zf3cloth" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#0b1222"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="56" rx="16" ry="6" fill="rgba(0,0,0,.30)"/>
+  <path d="M20 28c2-7 7-12 12-12h2c6 0 11 5 12 12v16c0 6-4 10-10 10H30c-6 0-10-4-10-10V28z"
+    fill="url(#zf3cloth)" stroke="#0b0f17" stroke-width="2.8"/>
+  <path d="M24 18c0-7 5-12 10-12h0c7 0 12 5 12 12v2c0 4-3 7-7 7H31c-4 0-7-3-7-7v-2z"
+    fill="url(#zf3skin)" stroke="#0b0f17" stroke-width="2.6"/>
+  <path d="M18 14l-8 2" stroke="rgba(231,238,252,.75)" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path d="M46 14l8 2" stroke="rgba(231,238,252,.75)" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <circle cx="29" cy="18" r="2.1" fill="#e7eefc" opacity=".9"/>
+  <circle cx="38" cy="18" r="2.1" fill="#e7eefc" opacity=".9"/>
+  <circle cx="29" cy="18" r="1.0" fill="#0b0f17"/>
+  <circle cx="38" cy="18" r="1.0" fill="#0b0f17"/>
+  <path d="M27 23c4 1 8 1 12-1" fill="none" stroke="#0b0f17" stroke-width="2.4" stroke-linecap="round" opacity=".9"/>
+  <path d="M22 34c10 3 18 0 24-2" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M40 10c2 2 2 4 0 6" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+</svg>
+
+
+

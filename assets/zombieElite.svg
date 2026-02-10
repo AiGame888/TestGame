@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+      <linearGradient id="zeskin" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#a7f3d0"/>
+        <stop offset="1" stop-color="#14532d"/>
+      </linearGradient>
+      <linearGradient id="zecloak" x1="0" x2="1" y1="0" y2="1">
+        <stop offset="0" stop-color="#0f172a"/>
+        <stop offset="1" stop-color="#111827"/>
+      </linearGradient>
+      <linearGradient id="zeglow" x1="0" x2="1">
+        <stop offset="0" stop-color="#22d3ee"/>
+        <stop offset="1" stop-color="#a78bfa"/>
+      </linearGradient>
+    </defs>
+    <ellipse cx="32" cy="56" rx="16" ry="6" fill="rgba(0,0,0,.32)"/>
+    <path d="M16 26c2-8 9-14 16-14h2c7 0 14 6 16 14v18c0 7-5 12-12 12H28c-7 0-12-5-12-12V26z"
+      fill="url(#zecloak)" stroke="#0b0f17" stroke-width="3"/>
+    <path d="M22 18c0-7 5-12 10-12h0c7 0 12 5 12 12v2c0 4-3 7-7 7H29c-4 0-7-3-7-7v-2z"
+      fill="url(#zeskin)" stroke="#0b0f17" stroke-width="2.6"/>
+    <path d="M20 30h24" stroke="url(#zeglow)" stroke-width="3" stroke-linecap="round" opacity=".95"/>
+    <circle cx="28" cy="18" r="2.3" fill="rgba(34,211,238,.85)"/>
+    <circle cx="39" cy="18" r="2.3" fill="rgba(167,139,250,.85)"/>
+    <circle cx="28" cy="18" r="1.0" fill="#0b0f17"/>
+    <circle cx="39" cy="18" r="1.0" fill="#0b0f17"/>
+    <path d="M26 23c6 3 10 3 14 0" fill="none" stroke="#0b0f17" stroke-width="2.8" stroke-linecap="round" opacity=".9"/>
+    <path d="M26 34h12c2 0 4 2 4 4v6c0 3-2 5-5 5H27c-3 0-5-2-5-5v-6c0-2 2-4 4-4z"
+      fill="rgba(34,211,238,.10)" stroke="rgba(34,211,238,.65)" stroke-width="2.0"/>
+  </svg>

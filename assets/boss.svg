@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+      <linearGradient id="bskin" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#ff8a8a"/>
+        <stop offset="1" stop-color="#7f1d1d"/>
+      </linearGradient>
+      <linearGradient id="barmor" x1="0" x2="1">
+        <stop offset="0" stop-color="#111827"/>
+        <stop offset="1" stop-color="#3f0b0b"/>
+      </linearGradient>
+    </defs>
+    <ellipse cx="32" cy="56" rx="17" ry="7" fill="rgba(0,0,0,.34)"/>
+    <path d="M14 28c2-10 11-18 18-18h2c8 0 17 8 18 18v16c0 9-7 16-16 16H30c-9 0-16-7-16-16V28z"
+      fill="url(#barmor)" stroke="#0b0f17" stroke-width="3"/>
+    <path d="M20 16c0-7 5-12 12-12h0c8 0 14 5 14 12v2c0 5-4 9-9 9H29c-5 0-9-4-9-9v-2z"
+      fill="url(#bskin)" stroke="#0b0f17" stroke-width="2.8"/>
+    <!-- horns -->
+    <path d="M18 12l10 10" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" opacity=".92"/>
+    <path d="M46 12l-10 10" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" opacity=".92"/>
+    <!-- eyes -->
+    <path d="M26 18h6" stroke="#0b0f17" stroke-width="3" stroke-linecap="round"/>
+    <path d="M36 18h6" stroke="#0b0f17" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="29" cy="18" r="1.4" fill="#e7eefc"/>
+    <circle cx="39" cy="18" r="1.4" fill="#e7eefc"/>
+    <!-- mouth -->
+    <path d="M24 24c6 4 10 4 16 0" fill="none" stroke="#0b0f17" stroke-width="3.4" stroke-linecap="round" opacity=".9"/>
+    <!-- chest core -->
+    <path d="M26 34h12c2 0 4 2 4 4v6c0 3-2 5-5 5H27c-3 0-5-2-5-5v-6c0-2 2-4 4-4z"
+      fill="rgba(239,68,68,.20)" stroke="rgba(239,68,68,.70)" stroke-width="2.2"/>
+  </svg>

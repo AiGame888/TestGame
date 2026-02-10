@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="z3skin" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#b7ffcc"/>
+      <stop offset="1" stop-color="#1b6f45"/>
+    </linearGradient>
+    <linearGradient id="z3coat" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#3f6212"/>
+      <stop offset="1" stop-color="#0b2a12"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="56" rx="16" ry="6" fill="rgba(0,0,0,.30)"/>
+  <path d="M18 26c2-7 8-12 14-12h2c6 0 12 5 14 12v18c0 6-4 10-10 10H28c-6 0-10-4-10-10V26z"
+    fill="url(#z3coat)" stroke="#0b0f17" stroke-width="2.8"/>
+  <path d="M20 38c6 4 18 6 28 2" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22 18c0-7 5-12 10-12h0c7 0 12 5 12 12v2c0 4-3 7-7 7H29c-4 0-7-3-7-7v-2z"
+    fill="url(#z3skin)" stroke="#0b0f17" stroke-width="2.6"/>
+  <circle cx="28" cy="18" r="2.2" fill="#e7eefc" opacity=".9"/>
+  <circle cx="39" cy="18" r="2.2" fill="#e7eefc" opacity=".9"/>
+  <circle cx="28" cy="18" r="1.1" fill="#0b0f17"/>
+  <circle cx="39" cy="18" r="1.1" fill="#0b0f17"/>
+  <path d="M26 23c4 1 8 2 12-1" fill="none" stroke="#0b0f17" stroke-width="2.4" stroke-linecap="round" opacity=".9"/>
+  <!-- helmet -->
+  <path d="M20 16c3-8 10-10 12-10h0c10 0 16 7 16 16-3-4-7-6-16-6-7 0-10 1-12 0z"
+    fill="rgba(0,0,0,.22)"/>
+  <!-- scratches -->
+  <path d="M42 12c2 2 2 4 0 6" fill="none" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round" opacity=".70"/>
+</svg>
+
+
+

@@ -1,0 +1,754 @@
+[
+  {
+    "key": "bandit",
+    "file": "bandit.svg"
+  },
+  {
+    "key": "bandit2",
+    "file": "bandit2.svg"
+  },
+  {
+    "key": "bandit3",
+    "file": "bandit3.svg"
+  },
+  {
+    "key": "beastBoar",
+    "file": "beastBoar.svg"
+  },
+  {
+    "key": "beastWolf",
+    "file": "beastWolf.svg"
+  },
+  {
+    "key": "boss",
+    "file": "boss.svg"
+  },
+  {
+    "key": "cultist",
+    "file": "cultist.svg"
+  },
+  {
+    "key": "cultist2",
+    "file": "cultist2.svg"
+  },
+  {
+    "key": "demon",
+    "file": "demon.svg"
+  },
+  {
+    "key": "demon2",
+    "file": "demon2.svg"
+  },
+  {
+    "key": "demon_dead_0",
+    "file": "demon_dead_0.svg"
+  },
+  {
+    "key": "demon_dead_1",
+    "file": "demon_dead_1.svg"
+  },
+  {
+    "key": "demon_dead_2",
+    "file": "demon_dead_2.svg"
+  },
+  {
+    "key": "demon_hurt_0",
+    "file": "demon_hurt_0.svg"
+  },
+  {
+    "key": "demon_hurt_1",
+    "file": "demon_hurt_1.svg"
+  },
+  {
+    "key": "demon_walk_0",
+    "file": "demon_walk_0.svg"
+  },
+  {
+    "key": "demon_walk_1",
+    "file": "demon_walk_1.svg"
+  },
+  {
+    "key": "demon_walk_2",
+    "file": "demon_walk_2.svg"
+  },
+  {
+    "key": "demon_walk_3",
+    "file": "demon_walk_3.svg"
+  },
+  {
+    "key": "ogre",
+    "file": "ogre.svg"
+  },
+  {
+    "key": "pet",
+    "file": "pet.svg"
+  },
+  {
+    "key": "pet_attack_0",
+    "file": "pet_attack_0.svg"
+  },
+  {
+    "key": "pet_attack_1",
+    "file": "pet_attack_1.svg"
+  },
+  {
+    "key": "pet_attack_2",
+    "file": "pet_attack_2.svg"
+  },
+  {
+    "key": "pet_hurt_0",
+    "file": "pet_hurt_0.svg"
+  },
+  {
+    "key": "pet_hurt_1",
+    "file": "pet_hurt_1.svg"
+  },
+  {
+    "key": "pickupCrate",
+    "file": "pickupCrate.svg"
+  },
+  {
+    "key": "pickupHeal",
+    "file": "pickupHeal.svg"
+  },
+  {
+    "key": "pickupPet",
+    "file": "pickupPet.svg"
+  },
+  {
+    "key": "pickupPower",
+    "file": "pickupPower.svg"
+  },
+  {
+    "key": "pickupShield",
+    "file": "pickupShield.svg"
+  },
+  {
+    "key": "player",
+    "file": "player.svg"
+  },
+  {
+    "key": "player2",
+    "file": "player2.svg"
+  },
+  {
+    "key": "player2_dead_0",
+    "file": "player2_dead_0.svg"
+  },
+  {
+    "key": "player2_dead_1",
+    "file": "player2_dead_1.svg"
+  },
+  {
+    "key": "player2_dead_2",
+    "file": "player2_dead_2.svg"
+  },
+  {
+    "key": "player2_hurt_0",
+    "file": "player2_hurt_0.svg"
+  },
+  {
+    "key": "player2_hurt_1",
+    "file": "player2_hurt_1.svg"
+  },
+  {
+    "key": "player2_walk_0",
+    "file": "player2_walk_0.svg"
+  },
+  {
+    "key": "player2_walk_1",
+    "file": "player2_walk_1.svg"
+  },
+  {
+    "key": "player2_walk_2",
+    "file": "player2_walk_2.svg"
+  },
+  {
+    "key": "player2_walk_3",
+    "file": "player2_walk_3.svg"
+  },
+  {
+    "key": "player2_walk_4",
+    "file": "player2_walk_4.svg"
+  },
+  {
+    "key": "player2_walk_5",
+    "file": "player2_walk_5.svg"
+  },
+  {
+    "key": "player3",
+    "file": "player3.svg"
+  },
+  {
+    "key": "player3_dead_0",
+    "file": "player3_dead_0.svg"
+  },
+  {
+    "key": "player3_dead_1",
+    "file": "player3_dead_1.svg"
+  },
+  {
+    "key": "player3_dead_2",
+    "file": "player3_dead_2.svg"
+  },
+  {
+    "key": "player3_hurt_0",
+    "file": "player3_hurt_0.svg"
+  },
+  {
+    "key": "player3_hurt_1",
+    "file": "player3_hurt_1.svg"
+  },
+  {
+    "key": "player3_walk_0",
+    "file": "player3_walk_0.svg"
+  },
+  {
+    "key": "player3_walk_1",
+    "file": "player3_walk_1.svg"
+  },
+  {
+    "key": "player3_walk_2",
+    "file": "player3_walk_2.svg"
+  },
+  {
+    "key": "player3_walk_3",
+    "file": "player3_walk_3.svg"
+  },
+  {
+    "key": "player3_walk_4",
+    "file": "player3_walk_4.svg"
+  },
+  {
+    "key": "player3_walk_5",
+    "file": "player3_walk_5.svg"
+  },
+  {
+    "key": "player_dead_0",
+    "file": "player_dead_0.svg"
+  },
+  {
+    "key": "player_dead_1",
+    "file": "player_dead_1.svg"
+  },
+  {
+    "key": "player_dead_2",
+    "file": "player_dead_2.svg"
+  },
+  {
+    "key": "player_hurt_0",
+    "file": "player_hurt_0.svg"
+  },
+  {
+    "key": "player_hurt_1",
+    "file": "player_hurt_1.svg"
+  },
+  {
+    "key": "player_walk_0",
+    "file": "player_walk_0.svg"
+  },
+  {
+    "key": "player_walk_1",
+    "file": "player_walk_1.svg"
+  },
+  {
+    "key": "player_walk_2",
+    "file": "player_walk_2.svg"
+  },
+  {
+    "key": "player_walk_3",
+    "file": "player_walk_3.svg"
+  },
+  {
+    "key": "player_walk_4",
+    "file": "player_walk_4.svg"
+  },
+  {
+    "key": "player_walk_5",
+    "file": "player_walk_5.svg"
+  },
+  {
+    "key": "vampire",
+    "file": "vampire.svg"
+  },
+  {
+    "key": "vampire2",
+    "file": "vampire2.svg"
+  },
+  {
+    "key": "vampire_dead_0",
+    "file": "vampire_dead_0.svg"
+  },
+  {
+    "key": "vampire_dead_1",
+    "file": "vampire_dead_1.svg"
+  },
+  {
+    "key": "vampire_dead_2",
+    "file": "vampire_dead_2.svg"
+  },
+  {
+    "key": "vampire_hurt_0",
+    "file": "vampire_hurt_0.svg"
+  },
+  {
+    "key": "vampire_hurt_1",
+    "file": "vampire_hurt_1.svg"
+  },
+  {
+    "key": "vampire_walk_0",
+    "file": "vampire_walk_0.svg"
+  },
+  {
+    "key": "vampire_walk_1",
+    "file": "vampire_walk_1.svg"
+  },
+  {
+    "key": "vampire_walk_2",
+    "file": "vampire_walk_2.svg"
+  },
+  {
+    "key": "vampire_walk_3",
+    "file": "vampire_walk_3.svg"
+  },
+  {
+    "key": "zombie",
+    "file": "zombie.svg"
+  },
+  {
+    "key": "zombie2",
+    "file": "zombie2.svg"
+  },
+  {
+    "key": "zombie2_dead_0",
+    "file": "zombie2_dead_0.svg"
+  },
+  {
+    "key": "zombie2_dead_1",
+    "file": "zombie2_dead_1.svg"
+  },
+  {
+    "key": "zombie2_dead_2",
+    "file": "zombie2_dead_2.svg"
+  },
+  {
+    "key": "zombie2_hurt_0",
+    "file": "zombie2_hurt_0.svg"
+  },
+  {
+    "key": "zombie2_hurt_1",
+    "file": "zombie2_hurt_1.svg"
+  },
+  {
+    "key": "zombie2_walk_0",
+    "file": "zombie2_walk_0.svg"
+  },
+  {
+    "key": "zombie2_walk_1",
+    "file": "zombie2_walk_1.svg"
+  },
+  {
+    "key": "zombie2_walk_2",
+    "file": "zombie2_walk_2.svg"
+  },
+  {
+    "key": "zombie2_walk_3",
+    "file": "zombie2_walk_3.svg"
+  },
+  {
+    "key": "zombie3",
+    "file": "zombie3.svg"
+  },
+  {
+    "key": "zombie3_dead_0",
+    "file": "zombie3_dead_0.svg"
+  },
+  {
+    "key": "zombie3_dead_1",
+    "file": "zombie3_dead_1.svg"
+  },
+  {
+    "key": "zombie3_dead_2",
+    "file": "zombie3_dead_2.svg"
+  },
+  {
+    "key": "zombie3_hurt_0",
+    "file": "zombie3_hurt_0.svg"
+  },
+  {
+    "key": "zombie3_hurt_1",
+    "file": "zombie3_hurt_1.svg"
+  },
+  {
+    "key": "zombie3_walk_0",
+    "file": "zombie3_walk_0.svg"
+  },
+  {
+    "key": "zombie3_walk_1",
+    "file": "zombie3_walk_1.svg"
+  },
+  {
+    "key": "zombie3_walk_2",
+    "file": "zombie3_walk_2.svg"
+  },
+  {
+    "key": "zombie3_walk_3",
+    "file": "zombie3_walk_3.svg"
+  },
+  {
+    "key": "zombieElite",
+    "file": "zombieElite.svg"
+  },
+  {
+    "key": "zombieElite2",
+    "file": "zombieElite2.svg"
+  },
+  {
+    "key": "zombieElite2_dead_0",
+    "file": "zombieElite2_dead_0.svg"
+  },
+  {
+    "key": "zombieElite2_dead_1",
+    "file": "zombieElite2_dead_1.svg"
+  },
+  {
+    "key": "zombieElite2_dead_2",
+    "file": "zombieElite2_dead_2.svg"
+  },
+  {
+    "key": "zombieElite2_hurt_0",
+    "file": "zombieElite2_hurt_0.svg"
+  },
+  {
+    "key": "zombieElite2_hurt_1",
+    "file": "zombieElite2_hurt_1.svg"
+  },
+  {
+    "key": "zombieElite2_walk_0",
+    "file": "zombieElite2_walk_0.svg"
+  },
+  {
+    "key": "zombieElite2_walk_1",
+    "file": "zombieElite2_walk_1.svg"
+  },
+  {
+    "key": "zombieElite2_walk_2",
+    "file": "zombieElite2_walk_2.svg"
+  },
+  {
+    "key": "zombieElite2_walk_3",
+    "file": "zombieElite2_walk_3.svg"
+  },
+  {
+    "key": "zombieElite_dead_0",
+    "file": "zombieElite_dead_0.svg"
+  },
+  {
+    "key": "zombieElite_dead_1",
+    "file": "zombieElite_dead_1.svg"
+  },
+  {
+    "key": "zombieElite_dead_2",
+    "file": "zombieElite_dead_2.svg"
+  },
+  {
+    "key": "zombieElite_hurt_0",
+    "file": "zombieElite_hurt_0.svg"
+  },
+  {
+    "key": "zombieElite_hurt_1",
+    "file": "zombieElite_hurt_1.svg"
+  },
+  {
+    "key": "zombieElite_walk_0",
+    "file": "zombieElite_walk_0.svg"
+  },
+  {
+    "key": "zombieElite_walk_1",
+    "file": "zombieElite_walk_1.svg"
+  },
+  {
+    "key": "zombieElite_walk_2",
+    "file": "zombieElite_walk_2.svg"
+  },
+  {
+    "key": "zombieElite_walk_3",
+    "file": "zombieElite_walk_3.svg"
+  },
+  {
+    "key": "zombieFast",
+    "file": "zombieFast.svg"
+  },
+  {
+    "key": "zombieFast2",
+    "file": "zombieFast2.svg"
+  },
+  {
+    "key": "zombieFast2_dead_0",
+    "file": "zombieFast2_dead_0.svg"
+  },
+  {
+    "key": "zombieFast2_dead_1",
+    "file": "zombieFast2_dead_1.svg"
+  },
+  {
+    "key": "zombieFast2_dead_2",
+    "file": "zombieFast2_dead_2.svg"
+  },
+  {
+    "key": "zombieFast2_hurt_0",
+    "file": "zombieFast2_hurt_0.svg"
+  },
+  {
+    "key": "zombieFast2_hurt_1",
+    "file": "zombieFast2_hurt_1.svg"
+  },
+  {
+    "key": "zombieFast2_walk_0",
+    "file": "zombieFast2_walk_0.svg"
+  },
+  {
+    "key": "zombieFast2_walk_1",
+    "file": "zombieFast2_walk_1.svg"
+  },
+  {
+    "key": "zombieFast2_walk_2",
+    "file": "zombieFast2_walk_2.svg"
+  },
+  {
+    "key": "zombieFast2_walk_3",
+    "file": "zombieFast2_walk_3.svg"
+  },
+  {
+    "key": "zombieFast3",
+    "file": "zombieFast3.svg"
+  },
+  {
+    "key": "zombieFast3_dead_0",
+    "file": "zombieFast3_dead_0.svg"
+  },
+  {
+    "key": "zombieFast3_dead_1",
+    "file": "zombieFast3_dead_1.svg"
+  },
+  {
+    "key": "zombieFast3_dead_2",
+    "file": "zombieFast3_dead_2.svg"
+  },
+  {
+    "key": "zombieFast3_hurt_0",
+    "file": "zombieFast3_hurt_0.svg"
+  },
+  {
+    "key": "zombieFast3_hurt_1",
+    "file": "zombieFast3_hurt_1.svg"
+  },
+  {
+    "key": "zombieFast3_walk_0",
+    "file": "zombieFast3_walk_0.svg"
+  },
+  {
+    "key": "zombieFast3_walk_1",
+    "file": "zombieFast3_walk_1.svg"
+  },
+  {
+    "key": "zombieFast3_walk_2",
+    "file": "zombieFast3_walk_2.svg"
+  },
+  {
+    "key": "zombieFast3_walk_3",
+    "file": "zombieFast3_walk_3.svg"
+  },
+  {
+    "key": "zombieFast_dead_0",
+    "file": "zombieFast_dead_0.svg"
+  },
+  {
+    "key": "zombieFast_dead_1",
+    "file": "zombieFast_dead_1.svg"
+  },
+  {
+    "key": "zombieFast_dead_2",
+    "file": "zombieFast_dead_2.svg"
+  },
+  {
+    "key": "zombieFast_hurt_0",
+    "file": "zombieFast_hurt_0.svg"
+  },
+  {
+    "key": "zombieFast_hurt_1",
+    "file": "zombieFast_hurt_1.svg"
+  },
+  {
+    "key": "zombieFast_walk_0",
+    "file": "zombieFast_walk_0.svg"
+  },
+  {
+    "key": "zombieFast_walk_1",
+    "file": "zombieFast_walk_1.svg"
+  },
+  {
+    "key": "zombieFast_walk_2",
+    "file": "zombieFast_walk_2.svg"
+  },
+  {
+    "key": "zombieFast_walk_3",
+    "file": "zombieFast_walk_3.svg"
+  },
+  {
+    "key": "zombieTank",
+    "file": "zombieTank.svg"
+  },
+  {
+    "key": "zombieTank2",
+    "file": "zombieTank2.svg"
+  },
+  {
+    "key": "zombieTank2_dead_0",
+    "file": "zombieTank2_dead_0.svg"
+  },
+  {
+    "key": "zombieTank2_dead_1",
+    "file": "zombieTank2_dead_1.svg"
+  },
+  {
+    "key": "zombieTank2_dead_2",
+    "file": "zombieTank2_dead_2.svg"
+  },
+  {
+    "key": "zombieTank2_hurt_0",
+    "file": "zombieTank2_hurt_0.svg"
+  },
+  {
+    "key": "zombieTank2_hurt_1",
+    "file": "zombieTank2_hurt_1.svg"
+  },
+  {
+    "key": "zombieTank2_walk_0",
+    "file": "zombieTank2_walk_0.svg"
+  },
+  {
+    "key": "zombieTank2_walk_1",
+    "file": "zombieTank2_walk_1.svg"
+  },
+  {
+    "key": "zombieTank2_walk_2",
+    "file": "zombieTank2_walk_2.svg"
+  },
+  {
+    "key": "zombieTank2_walk_3",
+    "file": "zombieTank2_walk_3.svg"
+  },
+  {
+    "key": "zombieTank3",
+    "file": "zombieTank3.svg"
+  },
+  {
+    "key": "zombieTank3_dead_0",
+    "file": "zombieTank3_dead_0.svg"
+  },
+  {
+    "key": "zombieTank3_dead_1",
+    "file": "zombieTank3_dead_1.svg"
+  },
+  {
+    "key": "zombieTank3_dead_2",
+    "file": "zombieTank3_dead_2.svg"
+  },
+  {
+    "key": "zombieTank3_hurt_0",
+    "file": "zombieTank3_hurt_0.svg"
+  },
+  {
+    "key": "zombieTank3_hurt_1",
+    "file": "zombieTank3_hurt_1.svg"
+  },
+  {
+    "key": "zombieTank3_walk_0",
+    "file": "zombieTank3_walk_0.svg"
+  },
+  {
+    "key": "zombieTank3_walk_1",
+    "file": "zombieTank3_walk_1.svg"
+  },
+  {
+    "key": "zombieTank3_walk_2",
+    "file": "zombieTank3_walk_2.svg"
+  },
+  {
+    "key": "zombieTank3_walk_3",
+    "file": "zombieTank3_walk_3.svg"
+  },
+  {
+    "key": "zombieTank_dead_0",
+    "file": "zombieTank_dead_0.svg"
+  },
+  {
+    "key": "zombieTank_dead_1",
+    "file": "zombieTank_dead_1.svg"
+  },
+  {
+    "key": "zombieTank_dead_2",
+    "file": "zombieTank_dead_2.svg"
+  },
+  {
+    "key": "zombieTank_hurt_0",
+    "file": "zombieTank_hurt_0.svg"
+  },
+  {
+    "key": "zombieTank_hurt_1",
+    "file": "zombieTank_hurt_1.svg"
+  },
+  {
+    "key": "zombieTank_walk_0",
+    "file": "zombieTank_walk_0.svg"
+  },
+  {
+    "key": "zombieTank_walk_1",
+    "file": "zombieTank_walk_1.svg"
+  },
+  {
+    "key": "zombieTank_walk_2",
+    "file": "zombieTank_walk_2.svg"
+  },
+  {
+    "key": "zombieTank_walk_3",
+    "file": "zombieTank_walk_3.svg"
+  },
+  {
+    "key": "zombie_dead_0",
+    "file": "zombie_dead_0.svg"
+  },
+  {
+    "key": "zombie_dead_1",
+    "file": "zombie_dead_1.svg"
+  },
+  {
+    "key": "zombie_dead_2",
+    "file": "zombie_dead_2.svg"
+  },
+  {
+    "key": "zombie_hurt_0",
+    "file": "zombie_hurt_0.svg"
+  },
+  {
+    "key": "zombie_hurt_1",
+    "file": "zombie_hurt_1.svg"
+  },
+  {
+    "key": "zombie_walk_0",
+    "file": "zombie_walk_0.svg"
+  },
+  {
+    "key": "zombie_walk_1",
+    "file": "zombie_walk_1.svg"
+  },
+  {
+    "key": "zombie_walk_2",
+    "file": "zombie_walk_2.svg"
+  },
+  {
+    "key": "zombie_walk_3",
+    "file": "zombie_walk_3.svg"
+  }
+]

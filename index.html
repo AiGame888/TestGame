@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>打殭屍：無限彈藥</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">打殭屍：無限彈藥</div>
+        <div class="hud" id="hud">
+          <div class="hud__item">
+            <div class="hud__label">關卡</div>
+            <div class="hud__value" id="uiLevel">1</div>
+          </div>
+          <div class="hud__item">
+            <div class="hud__label">等級</div>
+            <div class="hud__value" id="uiPlayerLevel">1</div>
+          </div>
+          <div class="hud__item">
+            <div class="hud__label">EXP</div>
+            <div class="hud__value" id="uiXp">0/20</div>
+          </div>
+          <div class="hud__item">
+            <div class="hud__label">護盾</div>
+            <div class="hud__value" id="uiShield">0/0</div>
+          </div>
+          <div class="hud__item">
+            <div class="hud__label">武器</div>
+            <div class="hud__value" id="uiWeapon">突擊步槍 Lv.1｜1/12 種攻擊｜總堆疊 1</div>
+          </div>
+          <div class="hud__item">
+            <div class="hud__label">跟班</div>
+            <div class="hud__value" id="uiPets">0/5</div>
+          </div>
+          <div class="hud__item">
+            <div class="hud__label">攻擊</div>
+            <div class="hud__value" id="uiPower">1.0×</div>
+          </div>
+          <div class="hud__item">
+            <div class="hud__label">進度</div>
+            <div class="hud__value" id="uiKills">0</div>
+          </div>
+        </div>
+        <div class="topbar__actions">
+          <button id="btnPause" class="btn btn--ghost" type="button">暫停</button>
+        </div>
+      </header>
+
+      <main class="main">
+        <div class="canvasWrap">
+          <canvas id="game" width="1360" height="760"></canvas>
+          <div class="overlay" id="overlay">
+            <div class="card">
+              <div class="title">操作</div>
+              <ul class="tips">
+                <li><b>WASD / 方向鍵</b> 移動</li>
+                <li><b>自動攻擊</b>（武器會自己發射／可疊加升級）</li>
+                <li><b>F</b> 切換瞄準：自動鎖定 / 移動方向</li>
+                <li><b>P</b> 暫停 / 繼續</li>
+                <li><b>Enter</b> 開始 / 重開</li>
+              </ul>
+              <div class="btnRow">
+                <button id="btnStart" class="btn">開始遊戲</button>
+              </div>
+              <div class="note">
+                掉落道具：<b>紅十字</b>補血、<b>護盾晶片</b>充能護盾、<b>武器箱</b>升級/解鎖武器（每把 10 級）、<b>寵物核心</b>增加/升級跟班（最多 5 隻、每隻 10 級；跟班會主動近戰、也會受傷死亡）。
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="side">
+          <div class="panel">
+            <div class="panel__title">目標</div>
+            <div class="panel__body" id="uiObjective">清掉本關殭屍即可過關。</div>
+          </div>
+          <div class="panel">
+            <div class="panel__title">說明</div>
+            <div class="panel__body small">
+              - 每關會更難：殭屍更快、更硬、更多。<br />
+              - 武器彈藥無限，但有射速 / 散布差異。<br />
+              - 你有血條，碰到殭屍會受傷。<br />
+              - 拿道具會變強或回血，能一直疊加。<br />
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel__title">除錯</div>
+            <div class="panel__body small">
+              若你要我調整難度或手感，直接說：想要更像「倖存者」還是「射擊爽感」。
+            </div>
+          </div>
+        </aside>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__hint">提示：你的武器會自動發射；撿到武器箱會讓攻擊越來越華麗。</div>
+      </footer>
+    </div>
+
+    <script src="./game.js" defer></script>
+  </body>
+</html>
+
+

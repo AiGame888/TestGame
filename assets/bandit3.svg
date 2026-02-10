@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="b3_skin" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe3cf"/>
+      <stop offset="1" stop-color="#b96a4c"/>
+    </linearGradient>
+    <linearGradient id="b3_coat" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="56" rx="16" ry="6" fill="rgba(0,0,0,.28)"/>
+  <!-- trench coat -->
+  <path d="M18 26c2-7 8-12 14-12h2c6 0 12 5 14 12v20c0 6-4 10-10 10H28c-6 0-10-4-10-10V26z"
+        fill="url(#b3_coat)" stroke="#0b0f17" stroke-width="2.8"/>
+  <path d="M26 26l6 10 6-10" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" opacity=".9"/>
+  <path d="M24 36h16" stroke="rgba(231,238,252,.18)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M24 44c4 2 12 2 16 0" fill="none" stroke="rgba(245,158,11,.22)" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- head -->
+  <path d="M22 18c0-7 5-12 10-12h0c7 0 12 5 12 12v2c0 4-3 7-7 7H29c-4 0-7-3-7-7v-2z"
+        fill="url(#b3_skin)" stroke="#0b0f17" stroke-width="2.6"/>
+  <!-- visor -->
+  <path d="M24 15h16c1 0 2 1 2 2v3c0 1-1 2-2 2H24c-1 0-2-1-2-2v-3c0-1 1-2 2-2z"
+        fill="#0b0f17" opacity=".9"/>
+  <path d="M25 18h14" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+  <!-- jaw -->
+  <path d="M26 23c4 2 8 2 12 0" fill="none" stroke="#0b0f17" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
+  <!-- shoulder plates -->
+  <path d="M16 28c2-3 6-6 10-6l-2 7c-4 2-6 2-8-1z" fill="#1f2937" stroke="#0b0f17" stroke-width="2.2"/>
+  <path d="M48 28c-2-3-6-6-10-6l2 7c4 2 6 2 8-1z" fill="#1f2937" stroke="#0b0f17" stroke-width="2.2"/>
+</svg>
+
+
+

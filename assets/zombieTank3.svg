@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="zt3skin" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#8ef0b2"/>
+      <stop offset="1" stop-color="#155a38"/>
+    </linearGradient>
+    <linearGradient id="zt3armor" x1="0" x2="1">
+      <stop offset="0" stop-color="#1f2937"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="56" rx="16" ry="6" fill="rgba(0,0,0,.33)"/>
+  <path d="M14 26c3-9 10-14 18-14h2c8 0 15 6 18 14v18c0 8-6 14-14 14H28c-8 0-14-6-14-14V26z"
+    fill="url(#zt3armor)" stroke="#0b0f17" stroke-width="3"/>
+  <path d="M18 34h28c3 0 6 3 6 6v6c0 4-3 7-7 7H19c-4 0-7-3-7-7v-6c0-3 3-6 6-6z"
+    fill="rgba(0,0,0,.22)" stroke="rgba(255,255,255,.10)" stroke-width="2"/>
+  <path d="M22 18c0-7 5-12 10-12h0c7 0 12 5 12 12v2c0 4-3 7-7 7H29c-4 0-7-3-7-7v-2z"
+    fill="url(#zt3skin)" stroke="#0b0f17" stroke-width="2.6"/>
+  <path d="M18 12l8 8M46 12l-8 8" stroke="#f59e0b" stroke-width="3.6" stroke-linecap="round" opacity=".9"/>
+  <circle cx="28" cy="18" r="2.2" fill="#e7eefc" opacity=".9"/>
+  <circle cx="39" cy="18" r="2.2" fill="#e7eefc" opacity=".9"/>
+  <circle cx="28" cy="18" r="1.1" fill="#0b0f17"/>
+  <circle cx="39" cy="18" r="1.1" fill="#0b0f17"/>
+  <path d="M26 23c6 2 10 2 14 0" fill="none" stroke="#0b0f17" stroke-width="2.8" stroke-linecap="round" opacity=".85"/>
+  <path d="M22 30h20" stroke="rgba(255,255,255,.10)" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
+
+
+

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+  <defs>
+    <linearGradient id="blue" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#93c5fd"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e2e8f0"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="56" rx="15" ry="5.5" fill="rgba(0,0,0,.26)"/>
+  
+  <path d="M22 30.00c0-7 5-12 10-12h0c7 0 12 5 12 12v10c0 7-5 12-12 12h0c-7 0-12-5-12-12v-10z" fill="url(#blue)" stroke="#0b0f17" stroke-width="2.8"/>
+  <path d="M18 24.00c2-10 9-16 14-16h0c8 0 15 6 14 16v4c0 6-5 10-10 10H28c-5 0-10-4-10-10v-4z" fill="url(#blue)" stroke="#0b0f17" stroke-width="2.8"/>
+  <path d="M22 12.00l-6-6 9-1 1 9z" fill="url(#metal)" stroke="#0b0f17" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M42 12.00l6-6-9-1-1 9z" fill="url(#metal)" stroke="#0b0f17" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="22" y="18.00" width="20" height="12" rx="6" fill="rgba(11,15,23,.86)" stroke="#0b0f17" stroke-width="2.2"/>
+  
+  <circle cx="28" cy="24.0" r="2.7" fill="#ef4444" opacity="0.95"/>
+  <circle cx="36" cy="24.0" r="2.7" fill="#ef4444" opacity="0.95"/>
+  <path d="M27 28.00c3 1 7 1 10 0" fill="none" stroke="#e7eefc" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+  <path d="M44 16q6 2 3 8" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+
+  <path d="M22 31.00c4-4 16-4 20 0" fill="none" stroke="rgba(245,158,11,.28)" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="32" cy="33.50" r="3.6" fill="#fbbf24" stroke="#0b0f17" stroke-width="2.2"/>
+  <circle cx="32" cy="33.50" r="1.0" fill="#0b0f17" opacity="0.85"/>
+
+</svg>
+

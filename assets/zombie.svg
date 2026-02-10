@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+      <linearGradient id="zskin" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#9ae6b4"/>
+        <stop offset="1" stop-color="#1f6f4a"/>
+      </linearGradient>
+      <linearGradient id="zcloth" x1="0" x2="1" y1="0" y2="1">
+        <stop offset="0" stop-color="#6b7280"/>
+        <stop offset="1" stop-color="#111827"/>
+      </linearGradient>
+    </defs>
+    <ellipse cx="32" cy="56" rx="16" ry="6" fill="rgba(0,0,0,.30)"/>
+    <!-- torn clothes -->
+    <path d="M18 26c2-7 8-12 14-12h2c6 0 12 5 14 12v18c0 6-4 10-10 10H28c-6 0-10-4-10-10V26z"
+      fill="url(#zcloth)" stroke="#0b0f17" stroke-width="2.8"/>
+    <path d="M20 38c6 4 18 6 28 2" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="2" stroke-linecap="round"/>
+    <!-- head -->
+    <path d="M22 18c0-7 5-12 10-12h0c7 0 12 5 12 12v2c0 4-3 7-7 7H29c-4 0-7-3-7-7v-2z"
+      fill="url(#zskin)" stroke="#0b0f17" stroke-width="2.6"/>
+    <circle cx="28" cy="18" r="2.2" fill="#e7eefc" opacity=".9"/>
+    <circle cx="39" cy="18" r="2.2" fill="#e7eefc" opacity=".9"/>
+    <circle cx="28" cy="18" r="1.1" fill="#0b0f17"/>
+    <circle cx="39" cy="18" r="1.1" fill="#0b0f17"/>
+    <path d="M26 23c4 2 8 2 12 0" fill="none" stroke="#0b0f17" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
+    <!-- blood / scars -->
+    <path d="M41 12c2 2 2 4 0 6" fill="none" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round" opacity=".75"/>
+    <path d="M24 12c-1 2-1 4 1 6" fill="none" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round" opacity=".65"/>
+  </svg>
